@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طاقتنا... مستقبلنا: التنمية المستدامة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 طاقتنا... مستقبلنا 💡</h1>
+        <p>موقع تفاعلي للتوعية بأهمية التنمية المستدامة للطاقة المحدودة</p>
+    </header>
+
+    <main>
+        <section id="introduction" class="content-box">
+            <h2>🌍 لماذا التنمية المستدامة للطاقة؟</h2>
+            <p>الطاقة المحدودة (كالوقود الأحفوري) ضرورية، لكنها تنضب وتسبب التغير المناخي. التنمية المستدامة تضمن حق الأجيال القادمة في الموارد والحياة النظيفة. اكتشف كيف!</p>
+        </section>
+
+        <section id="carbon-calculator" class="content-box interactive-section">
+            <h2>👣 احسب بصمتك الكربونية!</h2>
+            <p>أدخل عاداتك اليومية لترى كمية ثاني أكسيد الكربون التي تنتجها، واعرف كيف تقللها.</p>
+            
+            <div class="calculator-form">
+                <label for="electricity">استهلاك الكهرباء الشهري (كيلووات/ساعة):</label>
+                <input type="number" id="electricity" value="300" min="0">
+
+                <label for="car-km">المسافة المقطوعة بالسيارة أسبوعياً (كم):</label>
+                <input type="number" id="car-km" value="100" min="0">
+
+                <label for="flights">عدد الرحلات الجوية القصيرة سنوياً:</label>
+                <input type="number" id="flights" value="0" min="0">
+
+                <button onclick="calculateCarbonFootprint()">احسب الآن</button>
+            </div>
+
+            <div id="result-box" class="result-box hidden">
+                <h3>نتيجة بصمتك السنوية التقديرية:</h3>
+                <p id="footprint-value"></p>
+                <p id="tip-message"></p>
+                <button onclick="document.getElementById('result-box').classList.add('hidden')">إخفاء النتيجة</button>
+            </div>
+        </section>
+        
+        <section id="solutions" class="content-box">
+            <h2>💡 الحلول الخضراء (الطاقة المتجددة وكفاءة الطاقة)</h2>
+            <div class="solution-grid">
+                <div class="solution-card">
+                    <h3>الشمسية 🌞</h3>
+                    <p>استغل قوة الشمس لتوليد الكهرباء وتسخين المياه. مصدر متوفر ونظيف.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>الرياح 🌬️</h3>
+                    <p>توربينات الرياح تحول حركة الهواء إلى طاقة كهربائية دون انبعاثات.</p>
+                </div>
+                <div class="solution-card">
+                    <h3>ترشيد الاستهلاك</h3>
+                    <p>أفضل طاقة هي تلك التي لا نستهلكها! استبدل المصابيح التقليدية بـ LED.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 موقع التوعية بالتنمية المستدامة للطاقة. نعمل لأجل مستقبل أفضل.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
